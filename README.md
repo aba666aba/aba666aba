@@ -38,16 +38,14 @@
 
 ## 🚀 精选项目
 
-<!-- notranslate：阻止浏览器自动翻译把 Electron/Agent/仓库名翻花 -->
-<div class="notranslate" translate="no">
+<!-- 注意：GitHub 消毒器会剥掉 notranslate 类/translate 属性，README 内容侧无法防浏览器自动翻译；
+     术语翻花（如 Electron→电子）请关掉 Chrome 对 github.com 的自动翻译。 -->
 
 | 项目 | 一句话介绍 | 主要技术 |
 |---|---|---|
 | [**SixCoder**](https://github.com/aba666aba/SixCoder) | 一条三模式流水线：造物（夜间从 0 生成可运行软件）→ 精修 → 审阅，交付报告只说真话 | Python · FastAPI · Electron · Docker |
 | [**production-internship**](https://github.com/aba666aba/production-internship) | 智能科研助理：面向科研文献的 RAG + Agent 私有知识库问答系统 | Python · RAG · Agent |
 | [**TCMAI**](https://github.com/aba666aba/TCMAI) | 中医药智能方剂生成：NLU + 知识图谱 + 深度学习三引擎协同的桌面应用 | PyTorch · NLU · 知识图谱 |
-
-</div>
 
 ## 📊 GitHub 数据
 
