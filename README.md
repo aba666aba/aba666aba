@@ -4,11 +4,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:a855f7,100:ec4899&height=220&section=header&text=aba666aba&fontSize=58&fontColor=ffffff&animation=fadeIn&desc=%E6%8A%8A%E6%83%B3%E6%B3%95%E5%81%9A%E6%88%90%E8%83%BD%E8%B7%91%E7%9A%84%E4%B8%9C%E8%A5%BF&descSize=19&descY=72" width="100%" alt="banner" />
+# 你好，我是 aba666aba 👋
 
-<a href="https://github.com/aba666aba">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=A5B4FC&center=true&vCenter=true&width=600&lines=%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91%E8%80%85+%C2%B7+%E5%81%9A%E8%87%AA%E5%B7%B1%E6%83%B3%E7%94%A8%E7%9A%84%E4%B8%9C%E8%A5%BF;RAG+%C2%B7+Agent+%C2%B7+%E6%8E%A8%E7%90%86%E9%83%A8%E7%BD%B2;%E8%AE%A9%E4%BA%A4%E4%BB%98%E6%8A%A5%E5%91%8A%E4%B8%8D%E8%AF%B4%E8%B0%8E" alt="typing" />
-</a>
+**把想法做成能跑的东西。**
 
 </div>
 
@@ -77,7 +75,5 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=aba666aba&color=6366f1&style=flat-square&label=Profile+Views)
 [![Email](https://img.shields.io/badge/GitHub_联系-aba666aba-181717?style=flat-square&logo=github)](https://github.com/aba666aba)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,50:a855f7,100:6366f1&height=120&section=footer" width="100%" alt="footer" />
 
 </div>
